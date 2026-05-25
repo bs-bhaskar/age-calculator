@@ -17,23 +17,23 @@ A simple and responsive **Age Calculator Web App** built using **HTML, CSS, and 
 
 ## 📸 Screenshot
 
-![App Screenshot](./screenshot.png)
+![App Screenshot](./1.png)
 
 > Add your project screenshot inside repository and name it:
 >
-> `screenshot.png`
+> `1.png`
 
 ---
 
 ## 🌐 Live Demo
 
 🔗 **Live Link:**  
-[Click Here To Use Age Calculator](YOUR_LIVE_LINK_HERE)
+[Click Here To Use Age Calculator](https://age-calculator-mu-lake.vercel.app/)
 
 Example:
 
 ```md
-https://bhaskar-age-calculator.netlify.app/
+https://age-calculator-mu-lake.vercel.app/
 ```
 
 ---
@@ -90,7 +90,7 @@ You are 20 years 3 months and 14 days old
 Clone repository:
 
 ```bash
-git clone https://github.com/YourUsername/Age-Calculator.git
+git clone https://github.com/bs-bhaskar/age-calculator.git
 ```
 
 Open folder:
